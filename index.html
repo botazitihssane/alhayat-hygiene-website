@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alhayat Hygiène et Service | Lutte contre les nuisibles &amp; désinfection</title>
+<meta name="description" content="Alhayat Hygiène et Service SARL — dératisation, désinsectisation et désinfection professionnelle pour particuliers et entreprises. Devis gratuit sur WhatsApp.">
+
+<!-- Open Graph : pour un bel aperçu quand le lien est partagé sur Instagram / Facebook / WhatsApp -->
+<meta property="og:title" content="Alhayat Hygiène et Service">
+<meta property="og:description" content="Lutte contre les nuisibles et désinfection des lieux. Intervention rapide, devis gratuit.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#12261F;
+    --base:#F4F7F2;
+    --panel:#FFFFFF;
+    --primary:#1F5A44;
+    --primary-dark:#123B2C;
+    --accent:#E8A33D;
+    --alert:#C1502E;
+    --sage:#D8E4D9;
+    --text-muted:#4B5A52;
+    --line: rgba(18,38,31,0.14);
+    --radius: 14px;
+    --maxw: 1180px;
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--base);
+    color:var(--ink);
+    font-family:'Inter', sans-serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3, .display{
+    font-family:'Space Grotesk', sans-serif;
+    color:var(--ink);
+    line-height:1.1;
+    letter-spacing:-0.01em;
+  }
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:0.78rem;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--primary);
+    display:flex;
+    align-items:center;
+    gap:0.6em;
+  }
+  .eyebrow::before{
+    content:"";
+    width:18px; height:2px;
+    background:var(--accent);
+    display:inline-block;
+  }
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+
+  /* --- Signature element: barrier / perimeter divider --- */
+  .barrier{
+    height:10px;
+    width:100%;
+    background-image: repeating-linear-gradient(
+      to right,
+      var(--accent) 0, var(--accent) 14px,
+      transparent 14px, transparent 26px
+    );
+    opacity:0.9;
+  }
+
+  /* --- Header --- */
+  header{
+    position:sticky; top:0; z-index:100;
+    background:rgba(244,247,242,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 24px;
+    max-width:var(--maxw); margin:0 auto;
+  }
+  .brand{
+    display:flex; align-items:center; gap:10px;
+    font-family:'Space Grotesk', sans-serif;
+    font-weight:700; font-size:1.15rem;
+  }
+  .brand-mark{
+    width:34px; height:34px; border-radius:8px;
+    background:var(--primary);
+    display:flex; align-items:center; justify-content:center;
+    color:var(--base); font-size:1rem; flex-shrink:0;
+  }
+  .brand small{
+    display:block; font-family:'Inter'; font-weight:500;
+    font-size:0.62rem; letter-spacing:0.08em; text-transform:uppercase;
+    color:var(--text-muted);
+  }
+  nav ul{
+    list-style:none; display:flex; gap:32px;
+  }
+  nav a{
+    font-size:0.92rem; font-weight:500; color:var(--ink);
+    position:relative; padding:4px 0;
+  }
+  nav a:hover{color:var(--primary);}
+  .nav-cta{
+    display:flex; align-items:center; gap:16px;
+  }
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:11px 20px; border-radius:999px;
+    font-weight:600; font-size:0.9rem;
+    border:1px solid transparent;
+    cursor:pointer; transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .btn:hover{transform:translateY(-1px);}
+  .btn-primary{
+    background:var(--primary); color:#fff;
+    box-shadow:0 4px 14px rgba(31,90,68,0.28);
+  }
+  .btn-primary:hover{box-shadow:0 6px 18px rgba(31,90,68,0.36);}
+  .btn-accent{
+    background:var(--accent); color:var(--ink);
+    box-shadow:0 4px 14px rgba(232,163,61,0.35);
+  }
+  .btn-ghost{
+    border-color:var(--line); color:var(--ink); background:transparent;
+  }
+  .menu-toggle{
+    display:none;
+    background:none; border:none; cursor:pointer;
+    width:40px; height:40px;
+    flex-direction:column; align-items:center; justify-content:center; gap:5px;
+  }
+  .menu-toggle span{
+    width:22px; height:2px; background:var(--ink); display:block;
+    transition:transform .2s ease, opacity .2s ease;
+  }
+
+  /* --- Hero --- */
+  .hero{
+    padding:64px 0 56px;
+    position:relative;
+  }
+  .hero-grid{
+    display:grid; grid-template-columns:1.1fr 0.9fr; gap:48px; align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(2.1rem, 4.4vw, 3.4rem);
+    margin:18px 0 20px;
+  }
+  .hero h1 em{
+    font-style:normal; color:var(--primary);
+  }
+  .hero p{
+    font-size:1.05rem; color:var(--text-muted); max-width:46ch; margin-bottom:30px;
+  }
+  .hero-actions{display:flex; gap:14px; flex-wrap:wrap;}
+  .hero-visual{
+    position:relative;
+    background:var(--primary);
+    border-radius:20px;
+    aspect-ratio:1/1;
+    display:flex; align-items:center; justify-content:center;
+    overflow:hidden;
+  }
+  .hero-visual svg{width:78%; height:78%;}
+  .hero-badge{
+    position:absolute; bottom:18px; left:18px; right:18px;
+    background:rgba(255,255,255,0.96);
+    border-radius:12px;
+    padding:14px 16px;
+    display:flex; align-items:center; gap:12px;
+  }
+  .hero-badge .dot{
+    width:10px; height:10px; border-radius:50%;
+    background:var(--accent); flex-shrink:0;
+  }
+  .hero-badge span{font-size:0.85rem; font-weight:500;}
+  .trust-row{
+    display:flex; gap:28px; margin-top:36px; flex-wrap:wrap;
+  }
+  .trust-item{
+    display:flex; align-items:center; gap:10px;
+    font-size:0.85rem; color:var(--text-muted); font-weight:500;
+  }
+  .trust-item .ico{color:var(--primary); font-size:1.1rem;}
+
+  /* --- Section shell --- */
+  section{padding:76px 0;}
+  .section-head{max-width:640px; margin-bottom:44px;}
+  .section-head h2{font-size:clamp(1.7rem, 3vw, 2.3rem); margin-top:14px;}
+  .section-head p{color:var(--text-muted); margin-top:14px; font-size:1rem;}
+
+  /* --- About --- */
+  #apropos{background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .about-grid{display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start;}
+  .about-grid p{color:var(--text-muted); margin-bottom:16px;}
+  .stat-list{display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-top:8px;}
+  .stat{
+    background:var(--base); border:1px solid var(--line); border-radius:var(--radius);
+    padding:20px;
+  }
+  .stat b{font-family:'Space Grotesk'; font-size:1.7rem; display:block; color:var(--primary);}
+  .stat span{font-size:0.82rem; color:var(--text-muted);}
+
+  /* --- Services --- */
+  .services-grid{
+    display:grid; grid-template-columns:repeat(3, 1fr); gap:22px;
+  }
+  .service-card{
+    background:var(--panel); border:1px solid var(--line); border-radius:var(--radius);
+    padding:26px; transition:border-color .15s ease, transform .15s ease;
+  }
+  .service-card:hover{border-color:var(--primary); transform:translateY(-3px);}
+  .service-num{
+    font-family:'IBM Plex Mono'; font-size:0.78rem; color:var(--accent); font-weight:500;
+  }
+  .service-card h3{font-size:1.12rem; margin:12px 0 10px;}
+  .service-card p{font-size:0.9rem; color:var(--text-muted);}
+  .service-icon{
+    width:44px; height:44px; border-radius:10px;
+    background:var(--sage);
+    display:flex; align-items:center; justify-content:center;
+    margin-bottom:14px; font-size:1.3rem;
+  }
+
+  /* --- CTA band --- */
+  .cta-band{
+    background:var(--primary-dark);
+    color:#fff; border-radius:20px;
+    padding:44px 40px;
+    display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;
+  }
+  .cta-band h3{color:#fff; font-size:1.5rem; max-width:28ch;}
+  .cta-band p{color:rgba(255,255,255,0.72); margin-top:8px; font-size:0.95rem;}
+
+  /* --- Contact --- */
+  #contact{background:var(--panel); border-top:1px solid var(--line);}
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:48px;}
+  .contact-list{display:flex; flex-direction:column; gap:18px; margin-top:8px;}
+  .contact-row{
+    display:flex; gap:14px; align-items:flex-start;
+    padding:16px; background:var(--base); border:1px solid var(--line); border-radius:var(--radius);
+  }
+  .contact-row .ico{
+    width:38px; height:38px; border-radius:9px; background:var(--primary); color:#fff;
+    display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:1.05rem;
+  }
+  .contact-row b{display:block; font-size:0.92rem;}
+  .contact-row span{font-size:0.85rem; color:var(--text-muted);}
+  .contact-panel{
+    background:var(--primary); color:#fff; border-radius:20px; padding:36px;
+  }
+  .contact-panel h3{color:#fff; font-size:1.4rem; margin-bottom:10px;}
+  .contact-panel p{color:rgba(255,255,255,0.78); font-size:0.92rem; margin-bottom:24px;}
+  .contact-panel .btn-accent{width:100%; justify-content:center; padding:15px;}
+  .zone-tags{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px;}
+  .zone-tags span{
+    font-size:0.78rem; font-family:'IBM Plex Mono';
+    border:1px solid rgba(255,255,255,0.3); border-radius:999px; padding:5px 12px;
+    color:rgba(255,255,255,0.85);
+  }
+
+  /* --- Footer --- */
+  footer{padding:32px 0 100px; }
+  .footer-inner{
+    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;
+    font-size:0.82rem; color:var(--text-muted);
+  }
+
+  /* --- Floating WhatsApp + mobile sticky bar --- */
+  .wa-float{
+    position:fixed; bottom:24px; right:24px; z-index:200;
+    width:58px; height:58px; border-radius:50%;
+    background:#25D366; color:#fff;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 8px 22px rgba(37,211,102,0.45);
+    font-size:1.6rem;
+  }
+  .mobile-cta-bar{display:none;}
+
+  /* ================= RESPONSIVE ================= */
+  @media (max-width: 900px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-visual{max-width:340px; margin:0 auto; aspect-ratio:1/1;}
+    .about-grid{grid-template-columns:1fr; gap:32px;}
+    .services-grid{grid-template-columns:1fr 1fr;}
+    .contact-grid{grid-template-columns:1fr; gap:28px;}
+  }
+
+  @media (max-width: 720px){
+    nav ul{
+      position:fixed; top:70px; left:0; right:0;
+      background:var(--panel);
+      flex-direction:column; gap:0;
+      border-bottom:1px solid var(--line);
+      max-height:0; overflow:hidden;
+      transition:max-height .25s ease;
+    }
+    nav ul.open{max-height:320px;}
+    nav ul li{width:100%; border-top:1px solid var(--line);}
+    nav a{display:block; padding:16px 24px;}
+    .nav-cta .btn-primary{display:none;}
+    .menu-toggle{display:flex;}
+
+    section{padding:52px 0;}
+    .hero{padding:36px 0 40px;}
+    .services-grid{grid-template-columns:1fr;}
+    .cta-band{padding:30px 24px; flex-direction:column; align-items:flex-start;}
+    .trust-row{gap:18px;}
+
+    /* Bottom sticky CTA bar for mobile (key for Instagram/Facebook traffic) */
+    .mobile-cta-bar{
+      display:flex; position:fixed; bottom:0; left:0; right:0; z-index:200;
+      background:var(--primary-dark);
+      padding:12px 16px;
+      gap:10px;
+    }
+    .mobile-cta-bar a{
+      flex:1; text-align:center; padding:13px; border-radius:10px;
+      font-weight:600; font-size:0.88rem;
+    }
+    .mobile-cta-bar .call{background:rgba(255,255,255,0.12); color:#fff;}
+    .mobile-cta-bar .wa{background:#25D366; color:#fff;}
+    footer{padding-bottom:96px;}
+    .wa-float{display:none;} /* remplacé par la barre mobile */
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important; scroll-behavior:auto !important;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-inner">
+    <a href="#accueil" class="brand">
+      <span class="brand-mark">AH</span>
+      <span>
+        Alhayat
+        <small>Hygiène &amp; Service</small>
+      </span>
+    </a>
+
+    <nav>
+      <ul id="navMenu">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="https://wa.me/212600000000?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20traitement%20anti-nuisibles." target="_blank" rel="noopener">
+        WhatsApp
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="barrier"></div>
+
+<main>
+
+  <!-- ================= ACCUEIL ================= -->
+  <section class="hero" id="accueil">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Dératisation · Désinsectisation · Désinfection</p>
+        <h1>Des lieux sains, <em>zéro nuisible</em>, en toute discrétion.</h1>
+        <p>Alhayat Hygiène et Service intervient chez les particuliers et les professionnels pour éliminer rats, insectes et bactéries — avec des produits homologués et une équipe formée.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="https://wa.me/212600000000?text=Bonjour%2C%20je%20souhaite%20un%20devis%20gratuit." target="_blank" rel="noopener">
+            💬 Devis gratuit sur WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="#services">Voir nos services</a>
+        </div>
+
+        <div class="trust-row">
+          <div class="trust-item"><span class="ico">✓</span> Intervention rapide</div>
+          <div class="trust-item"><span class="ico">✓</span> Produits homologués</div>
+          <div class="trust-item"><span class="ico">✓</span> Devis gratuit</div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="100" cy="100" r="86" stroke="#F4F7F2" stroke-width="2" stroke-dasharray="4 10" opacity="0.5"/>
+          <circle cx="100" cy="100" r="58" fill="#F4F7F2" opacity="0.08"/>
+          <path d="M100 46C74 46 54 66 54 92c0 30 24 54 46 62 22-8 46-32 46-62 0-26-20-46-46-46Z" fill="#F4F7F2"/>
+          <path d="M84 96c0-9 7-16 16-16s16 7 16 16-7 16-16 16-16-7-16-16Z" fill="#1F5A44"/>
+          <path d="M100 118v22M88 130l24 0" stroke="#1F5A44" stroke-width="4" stroke-linecap="round"/>
+        </svg>
+        <div class="hero-badge">
+          <span class="dot"></span>
+          <span>Traitement sans danger pour les enfants et animaux, une fois sec</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= A PROPOS ================= -->
+  <section id="apropos">
+    <div class="wrap about-grid">
+      <div>
+        <p class="eyebrow">À propos</p>
+        <h2>Une équipe locale, formée aux normes d'hygiène professionnelles.</h2>
+        <p>Alhayat Hygiène et Service SARL accompagne les foyers, commerces, restaurants et entreprises dans la lutte contre les nuisibles et la désinfection de leurs locaux. Chaque intervention commence par un diagnostic sur place, suivi d'un traitement adapté au type de nuisible et à l'espace concerné.</p>
+        <p>Notre objectif : un résultat visible dès la première intervention, et un suivi pour éviter toute réapparition.</p>
+      </div>
+      <div class="stat-list">
+        <div class="stat"><b>100%</b><span>Produits homologués</span></div>
+        <div class="stat"><b>24h</b><span>Délai d'intervention moyen</span></div>
+        <div class="stat"><b>7j/7</b><span>Disponibilité sur demande</span></div>
+        <div class="stat"><b>0€</b><span>Devis &amp; diagnostic</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SERVICES ================= -->
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Nos services</p>
+        <h2>Un traitement pour chaque type de nuisible</h2>
+        <p>Particuliers, commerces, restaurants, entrepôts : nos protocoles s'adaptent à chaque environnement.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🐀</div>
+          <p class="service-num">01</p>
+          <h3>Dératisation</h3>
+          <p>Élimination des rats et souris avec pose de pièges et d'appâts sécurisés, adaptés aux zones habitées.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🪳</div>
+          <p class="service-num">02</p>
+          <h3>Désinsectisation</h3>
+          <p>Traitement contre cafards, punaises de lit, fourmis, guêpes et autres insectes nuisibles.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🧴</div>
+          <p class="service-num">03</p>
+          <h3>Désinfection des lieux</h3>
+          <p>Désinfection complète des surfaces pour bureaux, commerces et espaces recevant du public.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🏢</div>
+          <p class="service-num">04</p>
+          <h3>Contrats professionnels</h3>
+          <p>Suivi périodique pour hôtels, restaurants et entreprises, avec passage régulier et rapport d'intervention.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">⚡</div>
+          <p class="service-num">05</p>
+          <h3>Intervention d'urgence</h3>
+          <p>Prise en charge rapide en cas d'infestation soudaine, sur rendez-vous prioritaire.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📋</div>
+          <p class="service-num">06</p>
+          <h3>Diagnostic &amp; devis</h3>
+          <p>Visite sur place pour identifier le nuisible et proposer un traitement adapté, sans engagement.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CTA BAND ================= -->
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h3>Une infestation à traiter rapidement ?</h3>
+        <p>Envoyez-nous votre localisation et une photo sur WhatsApp, on vous répond avec un créneau.</p>
+      </div>
+      <a class="btn btn-accent" href="https://wa.me/212600000000?text=Bonjour%2C%20j%27ai%20besoin%20d%27une%20intervention%20urgente." target="_blank" rel="noopener">
+        💬 Contacter maintenant
+      </a>
+    </div>
+  </div>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h2 style="margin-top:14px; font-size:clamp(1.7rem,3vw,2.3rem);">Parlons de votre besoin</h2>
+        <div class="contact-list">
+          <div class="contact-row">
+            <div class="ico">📍</div>
+            <div><b>Zone d'intervention</b><span>Ville, Quartier — précisez votre adresse complète</span></div>
+          </div>
+          <div class="contact-row">
+            <div class="ico">📞</div>
+            <div><b>Téléphone</b><span>+212 6 00 00 00 00</span></div>
+          </div>
+          <div class="contact-row">
+            <div class="ico">🕑</div>
+            <div><b>Horaires</b><span>Lun – Sam, 8h30 – 19h00</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-panel">
+        <h3>Devis gratuit en 2 minutes</h3>
+        <p>Décrivez votre problème sur WhatsApp (type de nuisible, lieu, urgence) et recevez une réponse avec un créneau d'intervention.</p>
+        <a class="btn btn-accent" href="https://wa.me/212600000000?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20traitement%20anti-nuisibles." target="_blank" rel="noopener">
+          💬 Écrire sur WhatsApp
+        </a>
+        <div class="zone-tags">
+          <span>Particuliers</span>
+          <span>Restaurants</span>
+          <span>Commerces</span>
+          <span>Entreprises</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>© 2026 Alhayat Hygiène et Service SARL. Tous droits réservés.</span>
+    <span>Conçu pour un service rapide, propre et sans tracas.</span>
+  </div>
+</footer>
+
+<!-- Bouton WhatsApp flottant (desktop / grand écran) -->
+<a class="wa-float" href="https://wa.me/212600000000?text=Bonjour%2C%20je%20souhaite%20un%20devis." target="_blank" rel="noopener" aria-label="Contacter sur WhatsApp">
+  💬
+</a>
+
+<!-- Barre sticky mobile (appel + WhatsApp) -->
+<div class="mobile-cta-bar">
+  <a class="call" href="tel:+212600000000">📞 Appeler</a>
+  <a class="wa" href="https://wa.me/212600000000?text=Bonjour%2C%20je%20souhaite%20un%20devis." target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<script>
+  const menuToggle = document.getElementById('menuToggle');
+  const navMenu = document.getElementById('navMenu');
+
+  menuToggle.addEventListener('click', () => {
+    navMenu.classList.toggle('open');
+  });
+
+  // Ferme le menu mobile après clic sur un lien
+  navMenu.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => navMenu.classList.remove('open'));
+  });
+</script>
+
+</body>
+</html>
